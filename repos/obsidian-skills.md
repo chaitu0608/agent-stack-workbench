@@ -53,6 +53,7 @@ These are the exact commands that were run on this repo, with their results:
 
 ## In the repo
 
+- `CHANGES-FROM-UPSTREAM.md` — the exact upstream commit and every file that differs
 - `AGENT-STACK.md` — how it fits a swarm
 - `TESTING.md` — full test report with output
 - `.claude/skills/obsidian-skills/SKILL.md` — Claude Code skill (installed as `agentstack-obsidian-skills`)

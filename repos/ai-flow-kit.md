@@ -7,8 +7,7 @@ Open-source framework for AI apps and agents in TypeScript, Go and Python.
 ## Get it
 
 ```bash
-gh repo clone chaitu0608/ai-flow-kit
-cd ai-flow-kit
+git clone https://github.com/genkit-ai/genkit.git   # the official repository
 ```
 
 ## Use it
@@ -57,6 +56,9 @@ These are the exact commands that were run on this repo, with their results:
 
 ## In the repo
 
+> My copy of this one is private. Use the official repository above; the guide and skill below are also on the Agent Stack site.
+
+- `CHANGES-FROM-UPSTREAM.md` — the exact upstream commit and every file that differs
 - `AGENT-STACK.md` — how it fits a swarm
 - `TESTING.md` — full test report with output
 - `.claude/skills/genkit/SKILL.md` — Claude Code skill (installed as `agentstack-genkit`)

@@ -62,6 +62,7 @@ async def m():
 
 ## In the repo
 
+- `CHANGES-FROM-UPSTREAM.md` — the exact upstream commit and every file that differs
 - `AGENT-STACK.md` — how it fits a swarm
 - `TESTING.md` — full test report with output
 - `.claude/skills/crawl4ai/SKILL.md` — Claude Code skill (installed as `agentstack-crawl4ai`)

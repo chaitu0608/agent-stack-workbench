@@ -18,7 +18,7 @@ npx github:chaitu0608/agent-stack skills
 gh repo clone chaitu0608/<repo>
 ```
 
-Each repo contains `AGENT-STACK.md` (how to use it in a swarm), `TESTING.md` (how it tested) and a Claude Code skill.
+Each public copy contains `CHANGES-FROM-UPSTREAM.md` (the exact upstream commit and every file that differs), `AGENT-STACK.md` (how to use it in a swarm), `TESTING.md` (how it tested) and a Claude Code skill. Langfuse and AI Flow Kit are listed with their official repositories.
 
 ## All repos
 
