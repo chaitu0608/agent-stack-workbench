@@ -7,8 +7,7 @@ Tests and red-teams your prompts and agents before your users do.
 ## Get it
 
 ```bash
-gh repo clone chaitu0608/promptfoo
-cd promptfoo
+git clone https://github.com/promptfoo/promptfoo.git   # the official repository
 ```
 
 ## Use it
@@ -58,6 +57,8 @@ These are the exact commands that were run on this repo, with their results:
 **Not tested here:** Only the assertions suite was run. The full suite is very large and includes provider integration tests that need API keys. Note: promptfoo asks for Node 24.15 or newer; this machine has 24.14, so the engine check was relaxed for the install.
 
 ## In the repo
+
+> My copy of this one is private. Use the official repository above; the guide and skill below are also on the Agent Stack site.
 
 - `CHANGES-FROM-UPSTREAM.md` — the exact upstream commit and every file that differs
 - `AGENT-STACK.md` — how it fits a swarm

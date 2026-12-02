@@ -7,8 +7,7 @@ AI file-type detection that knows what a file really is, even when the name lies
 ## Get it
 
 ```bash
-gh repo clone chaitu0608/magika
-cd magika
+git clone https://github.com/google/magika.git   # the official repository
 ```
 
 ## Use it
@@ -54,6 +53,8 @@ These are the exact commands that were run on this repo, with their results:
 **Not tested here:** The 2.0.0rc0 source build. To test it: update Rust (`rustup update` or `brew upgrade rust`), then `cd python && uv pip install -e . && pytest tests`.
 
 ## In the repo
+
+> My copy of this one is private. Use the official repository above; the guide and skill below are also on the Agent Stack site.
 
 - `CHANGES-FROM-UPSTREAM.md` — the exact upstream commit and every file that differs
 - `AGENT-STACK.md` — how it fits a swarm

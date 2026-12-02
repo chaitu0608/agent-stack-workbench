@@ -7,8 +7,7 @@ Catches API keys and secrets before they land in a commit.
 ## Get it
 
 ```bash
-gh repo clone chaitu0608/gitleaks
-cd gitleaks
+git clone https://github.com/gitleaks/gitleaks.git   # the official repository
 ```
 
 ## Use it
@@ -48,6 +47,8 @@ These are the exact commands that were run on this repo, with their results:
 **Result:** The full Go test suite (`go test ./...`) passes: config, detect, codec, report, sources and the rule generator utilities. The rule generator was also run separately: with the sample keys replaced by generated values every rule still validates, and the generated `config/gitleaks.toml` matches the shipped one line for line.
 
 ## In the repo
+
+> My copy of this one is private. Use the official repository above; the guide and skill below are also on the Agent Stack site.
 
 - `CHANGES-FROM-UPSTREAM.md` — the exact upstream commit and every file that differs
 - `AGENT-STACK.md` — how it fits a swarm
