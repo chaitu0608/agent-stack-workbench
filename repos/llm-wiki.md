@@ -7,8 +7,7 @@ An idea file: an AI builds and maintains a personal wiki from everything you sav
 ## Get it
 
 ```bash
-gh repo clone chaitu0608/llm-wiki
-cd llm-wiki
+git clone https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f.git llm-wiki   # the original idea file
 ```
 
 ## Use it

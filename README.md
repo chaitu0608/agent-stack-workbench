@@ -1,6 +1,6 @@
 # Agent Stack workbench
 
-My private index of every Agent Stack repo on [@chaitu0608](https://github.com/chaitu0608): what each one does, how to use it, and how it tested.
+An index of every Agent Stack repo on [@chaitu0608](https://github.com/chaitu0608): what each one does, how to use it, and how it tested.
 
 - Public site: https://chaitanya-agent-stack.vercel.app
 - Site source, doctor CLI and skills: https://github.com/chaitu0608/agent-stack
@@ -82,14 +82,9 @@ Each repo contains `AGENT-STACK.md` (how to use it in a swarm), `TESTING.md` (ho
 | [qmd](repos/qmd.md) | Local search over your notes, for agents. | Type check and 1,762 tests passed |
 | [obsidian-clipper](repos/obsidian-clipper.md) | One click saves any article into raw/. | Build and all 225 tests passed |
 
-## Other private repos
-
-| Repo | What |
-|---|---|
-| grok-bot-team-notes | Saved Grok Bot team guide and second-brain post (reference only) |
 
 ## Rules for these copies
 
-- They are private copies for personal use. Each keeps its original license and credits its authors.
+- Each repo is a copy of an open-source project. It keeps its original license and credits its authors; my additions are the guide, the skill, the test report and the secret-scan workflow.
 - Fixes to the tools themselves belong upstream (the links on each page).
 - Never commit keys: every repo runs a report-only gitleaks scan on push.

@@ -16,7 +16,7 @@ cd genai-processors
 **Install**
 
 ```bash
-pip install genai-processors
+pip install genai-processors 'mcp<2'   # mcp 2.x breaks its MCP tools
 ```
 
 **Quick start**
